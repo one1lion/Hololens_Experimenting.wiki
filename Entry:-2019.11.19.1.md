@@ -1,0 +1,1 @@
+I did a little bit of research (watched one video) on using Git with a Unity project.  It looks like the original .gitignore file I used is pretty decent.  I'm going to continue the tutorials.  To do this, I plan on creating a new Unity project in the repo and trying to do the steps from first tutorial after previewing what the next tutorial is going to be like.
