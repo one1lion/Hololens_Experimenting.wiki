@@ -1,0 +1,1 @@
+I completed through lesson 5, but couldn't quite get the touch sound to work on the Octa object.  It feels like I'm missing a step.  I added an Audio clip, but no audio file to it.  The rest of the instructions were easy to follow, but I'm confused on this one.  I'll figure it out tomorrow.
