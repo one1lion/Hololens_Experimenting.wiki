@@ -1,0 +1,19 @@
+## Entries
+ - 2019.11.16
+   - [Entry 1](https://github.com/one1lion/Hololens_Experimenting/wiki/Entry:-2019.11.16.1)
+   - [Entry 2](https://github.com/one1lion/Hololens_Experimenting/wiki/Entry:-2019.11.16.2)
+   - [Entry 3](https://github.com/one1lion/Hololens_Experimenting/wiki/Entry:-2019.11.16.3)
+   - [Entry 4](https://github.com/one1lion/Hololens_Experimenting/wiki/Entry:-2019.11.16.4)
+   - [Entry 5](https://github.com/one1lion/Hololens_Experimenting/wiki/Entry:-2019.11.16.5)
+ - 2019.11.17
+   - [Entry 1](https://github.com/one1lion/Hololens_Experimenting/wiki/Entry:-2019.11.17.1)
+   - [Entry 2](https://github.com/one1lion/Hololens_Experimenting/wiki/Entry:-2019.11.17.2)
+ - 2019.11.18
+   - [Entry 1](https://github.com/one1lion/Hololens_Experimenting/wiki/Entry:-2019.11.18.1)
+ - 2019.11.19
+   - [Entry 1](https://github.com/one1lion/Hololens_Experimenting/wiki/Entry:-2019.11.19.1)
+   - [Entry 2](https://github.com/one1lion/Hololens_Experimenting/wiki/Entry:-2019.11.19.2)
+ - 2019.11.20
+   - [Entry 1](https://github.com/one1lion/Hololens_Experimenting/wiki/Entry:-2019.11.20.1)
+ - 2019.11.21
+   - [Entry 1](https://github.com/one1lion/Hololens_Experimenting/wiki/Entry:-2019.11.21.1)
